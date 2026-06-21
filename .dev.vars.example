@@ -1,0 +1,2 @@
+AUTH_TOKEN=replace-with-client-facing-token
+MERLIN_AUTH_TOKEN=replace-with-optional-fallback-merlin-bearer-token

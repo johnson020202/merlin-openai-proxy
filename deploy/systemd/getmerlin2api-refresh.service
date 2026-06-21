@@ -1,0 +1,15 @@
+[Unit]
+Description=Refresh Merlin bearer token into Cloudflare KV
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/getmerlin2api
+EnvironmentFile=/etc/getmerlin2api-refresh.env
+ExecStart=/usr/bin/node /opt/getmerlin2api/refresh/merlin-token-refresh.mjs
+User=getmerlin
+Group=getmerlin
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,18 @@
+{
+  "name": "merlin-openai-proxy",
+  "version": "0.1.0",
+  "private": false,
+  "license": "MIT",
+  "description": "OpenAI-compatible Cloudflare Worker proxy for Merlin AI with optional KV token refresh.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "wrangler deploy --dry-run",
+    "refresh": "node refresh/merlin-token-refresh.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.57.0",
+    "wrangler": "^4.92.0"
+  }
+}

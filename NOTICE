@@ -1,0 +1,36 @@
+Merlin OpenAI Proxy
+Copyright (c) 2026
+
+This project is an independent, unofficial integration for using a logged-in
+Merlin AI web session behind an OpenAI-compatible API surface.
+
+Attribution
+-----------
+
+- The idea of exposing Merlin through an OpenAI-compatible Chat Completions
+  endpoint was inspired by the public repository:
+  https://github.com/SMNETSTUDIO/GetMerlin2Api
+
+  This repository is published as a clean Cloudflare Worker implementation and
+  does not vendor the upstream repository's source files or git history.
+  Review upstream licensing before copying code from that project.
+
+- Merlin AI and getmerlin.in are third-party services. This project is not
+  affiliated with, endorsed by, or sponsored by Merlin AI or Foyer.
+
+- OpenAI and the OpenAI API format are referenced only for compatibility.
+  This project is not affiliated with, endorsed by, or sponsored by OpenAI.
+
+- Cloudflare Workers, Cloudflare KV, and Wrangler are Cloudflare technologies
+  used as deployment/runtime infrastructure.
+
+- Playwright is used by the optional token refresher to operate a normal
+  browser session. Playwright is distributed by Microsoft under the Apache-2.0
+  license.
+
+Dependency Notices
+------------------
+
+Runtime/dev dependencies are declared in package.json. Their own licenses are
+provided by their npm packages and should be reviewed when redistributing a
+bundled build.

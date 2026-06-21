@@ -1,0 +1,16 @@
+name = "getmerlin2api"
+main = "src/worker.js"
+compatibility_date = "2026-05-22"
+workers_dev = true
+
+[observability]
+enabled = true
+
+[[kv_namespaces]]
+binding = "MERLIN_AUTH_KV"
+id = "replace-with-your-kv-namespace-id"
+
+[vars]
+MERLIN_CHAT_ENDPOINT = "https://www.getmerlin.in/arcane/api/v2/thread/unified"
+MERLIN_DEFAULT_MODEL = "gemini-2.5-flash-lite"
+MERLIN_MODELS = "gemini-2.5-flash-lite,minimax-m2.7,claude-4.5-haiku,kimi-k2.6,grok-4.3,deepseek-v4-pro,gemini-3.1-pro,gemini-3.5-flash,glm-5.1,gemini-3.1-flash-lite,gpt-5.5,gpt-5.4,claude-4.6-sonnet,claude-4.8-opus,minimax-m2.5,kimi-k2.5-thinking,claude-4.6-opus,claude-4.7-opus,gpt-5.2,gemini-3.0-flash"
